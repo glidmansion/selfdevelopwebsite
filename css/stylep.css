@@ -1,0 +1,59 @@
+
+
+/* Forward Investments ĹLC Original Stylesheet */
+
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: orange;
+}
+
+li {
+  margin: 20px;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:active {
+  background-color: orange;
+}
+
+img {
+  padding: 20px;
+}
+
+.green {
+  padding: 20px;
+}
+
+.red {
+  border: 5px;
+  padding: 30px;
+}
+
+.yellow {
+  color: black;
+  border: 5px;
+  border-style: dashed;
+  padding: 10px;
+}
+
+.feather {
+  width: 60px;
+  height: 60px;
+}
+
+.appoint {
+  margin: 10px;
+}
+
+footer {
+  padding: 30px;
+}

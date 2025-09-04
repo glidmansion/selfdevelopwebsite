@@ -1,0 +1,5 @@
+health
+wealth
+relationships
+tech
+travel
